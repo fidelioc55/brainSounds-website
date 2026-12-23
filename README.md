@@ -21,10 +21,6 @@ In the paper, the method is called **MAAS** (Multi-Area Auditory Synthesis).
 
 The website is served from the root of this repository, so keep `index.html` and its assets where they are.
 
-## Data
-
-The 7T fMRI dataset is available on [Dryad](https://doi.org/10.5061/dryad.0p2ngf258). It is not included in this repository.
-
 ## Citation
 
 ```bibtex
